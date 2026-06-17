@@ -1,0 +1,12 @@
+# Build and Temp artifacts
+bin/
+temp/
+output/
+
+# Inputs containing user APKs
+input/*.apk
+
+# Keystores (keep keys private)
+keystore/*.jks
+keystore/*.keystore
+!keystore/dolphinviewer.jks # Keep the demo keystore if needed
